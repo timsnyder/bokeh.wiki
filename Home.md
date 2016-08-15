@@ -1,0 +1,19 @@
+Welcome to @timsnyder's bokeh wiki!
+
+I'm going to keep track of some notes here that I don't really want to pollute [the upstream repo](https://github.com/bokeh/bokeh) with.  You are probably looking for [bokeh/bokeh's wiki](https://github.com/bokeh/bokeh/wiki)
+
+
+# Things to work on:
+- [ ] Finish #925
+- [ ] Custom 404 page #4241
+- [ ] Reorganize User Guide Pages #4776
+-- Is there a site profiling service that is friendly to FOSS projects that we could leverage to identify pages that should be broken up (load time is only one reason but it is probably the easiest to detect in an automated way).
+-- Conda's use of github interactive doc editing is pretty nice.  What are the reasons why bokeh doesn't make use of that?
+--- Is conda using reST or MD?  GH has support for reST.
+--- Does GH reST rendering use sphinx?
+--- GH support for sphinx extensions?
+--- Bokeh has quite a bit of "generated" content (i.e. the ref guide).  Might have to split the docs into human written repo and stuff that is generated from the code.
+- Issue Labels to look through:
+-- [tag: component: docs](https://github.com/bokeh/bokeh/labels/tag%3A%20component%3A%20docs)
+-- [tag: starter](https://github.com/bokeh/bokeh/labels/tag%3A%20starter)
+-- [tag: component: tests](https://github.com/bokeh/bokeh/labels/tag%3A%20component%3A%20tests)
