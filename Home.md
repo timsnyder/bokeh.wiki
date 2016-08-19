@@ -14,6 +14,7 @@ I'm going to keep track of some notes here that I don't really want to pollute [
     - GH support for sphinx extensions?
     - Bokeh has quite a bit of "generated" content (i.e. the ref guide).  Might have to split the docs into human written repo and stuff that is generated from the code.
 - [ ] The notebook race condition
+  - #4987 has the JS code snippet that signals back into kernel in an asynchronous way that the JS has loaded alright.
   - would having a real nbextension for bokeh help?
   - I assume there is not a way to synchronously execute code in Kernel from the JS or they would have done that.
   - Just read through output_notebook() from the python side to learn how it works and see if you see anything.
