@@ -2,6 +2,6 @@ Eventually I'll share this back with the core team and possibly submit a PR to [
 
 h1. Sauce Labs
 Make sure that you sign up for [Open Sauce](https://www.saucelabs.com/signup/plan/OSS), not the free trial.  If you do happen to sign up for the free trial, submit a support ticket asking for your account to be switched to Open instead of free.  You will need to acknowledge that:
-# This account will only test open source software
-# My tests and associated assets (including test scripts) will be publicly accessible at all times.
+1. This account will only test open source software
+1. My tests and associated assets (including test scripts) will be publicly accessible at all times.
 
