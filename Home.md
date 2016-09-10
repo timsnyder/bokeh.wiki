@@ -7,6 +7,8 @@ I'm going to keep track of some notes here that I don't really want to pollute [
 # Things to work on:
 - [ ] Finish [#925](/bokeh/bokeh/issues/925)
 - [ ] BoxZoom zoom out capability
+- [ ] Tool Icons [#3250](/bokeh/bokeh/issues/3250)
+  * Does Shay or anyone want to draw new icons?
 - [ ] [#5069](/bokeh/bokeh/issues/5069) 5069_add_docs_only_to_scripts_dev_environment
   * [X] Improve dev_environment script to install conda, conda-build and have a docs mode
   * [ ] Make the readthedocs.org page redirect to bokeh.pydata.org and stop looking broken
