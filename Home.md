@@ -8,7 +8,7 @@ I'm going to keep track of some notes here that I don't really want to pollute [
 - [ ] Finish [#925](/bokeh/bokeh/issues/925)
 - [ ] BoxZoom zoom out capability
 - [ ] [#5069](/bokeh/bokeh/issues/5069) 5069_add_docs_only_to_scripts_dev_environment
-  * [*] Improve dev_environment script to install conda, conda-build and have a docs mode
+  * [X] Improve dev_environment script to install conda, conda-build and have a docs mode
   * [ ] Make the readthedocs.org page redirect to bokeh.pydata.org and stop looking broken
   * [ ] Make htmlzip downloadable docs available from bokeh.pydata.org?
 - [ ] Custom 404 page [#4241](/bokeh/bokeh/issues/4241)
