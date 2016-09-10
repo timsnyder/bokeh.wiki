@@ -5,13 +5,13 @@ I'm going to keep track of some notes here that I don't really want to pollute [
 # Other Pages:
 
 # Things to work on:
-- [ ] Finish #925
+- [ ] Finish [#925](/bokeh/bokeh/issues/925)
 - [ ] BoxZoom zoom out capability
-- [ ] 5069_add_docs_only_to_scripts_dev_environment
+- [ ] [#5069](/bokeh/bokeh/issues/5069) 5069_add_docs_only_to_scripts_dev_environment
   * Improved dev_environment script to install conda, conda-build and have a docs mode
   * [ ] Make the readthedocs.org page redirect to bokeh.pydata.org and stop looking broken
-- [ ] Custom 404 page #4241
-- [ ] Reorganize User Guide Pages #4776
+- [ ] Custom 404 page [#4241](/bokeh/bokeh/issues/4241)
+- [ ] Reorganize User Guide Pages [#4776](/bokeh/bokeh/issues/4776)
  - Is there a site profiling service that is friendly to FOSS projects that we could leverage to identify pages that should be broken up (load time is only one reason but it is probably the easiest to detect in an automated way).
  - Conda's use of github interactive doc editing is pretty nice.  What are the reasons why bokeh doesn't make use of that?
     - Is conda using reST or MD?  GH has support for reST.
@@ -19,7 +19,7 @@ I'm going to keep track of some notes here that I don't really want to pollute [
     - GH support for sphinx extensions?
     - Bokeh has quite a bit of "generated" content (i.e. the ref guide).  Might have to split the docs into human written repo and stuff that is generated from the code.
 - [ ] The notebook race condition
-  - #4987 has the JS code snippet that signals back into kernel in an asynchronous way that the JS has loaded alright.
+  - [#4987](/bokeh/bokeh/issues/4987) has the JS code snippet that signals back into kernel in an asynchronous way that the JS has loaded alright.
   - would having a real nbextension for bokeh help?
   - I assume there is not a way to synchronously execute code in Kernel from the JS or they would have done that.
   - Just read through output_notebook() from the python side to learn how it works and see if you see anything.
