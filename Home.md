@@ -6,7 +6,8 @@ I'm going to keep track of some notes here that I don't really want to pollute [
 
 # Things to work on:
 - [ ] Finish [#925](/bokeh/bokeh/issues/925)
-- [ ] BoxZoom zoom out capability
+- [ ] BoxZoom zoom out capability [#3126](bokeh/bokeh/issues/3126)
+  * Consider [#4698](/bokeh/bokeh/issues/4698) dbl-click to reset
 - [ ] Tool Icons [#3250](/bokeh/bokeh/issues/3250)
   * Does Shay or anyone want to draw new icons?
 - [ ] [#5069](/bokeh/bokeh/issues/5069) 5069_add_docs_only_to_scripts_dev_environment
