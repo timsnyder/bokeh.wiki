@@ -10,6 +10,11 @@ I'm going to keep track of some notes here that I don't really want to pollute [
   * Consider [#4698](/bokeh/bokeh/issues/4698) dbl-click to reset
 - [ ] Tool Icons [#3250](/bokeh/bokeh/issues/3250)
   * Does Shay or anyone want to draw new icons?
+- [ ] [#4314](/bokeh/bokeh/issues/4314) fixup the integration tests to use models
+- [ ] develop workflow for non @bokeh/core users to run the integration tests with Sauce
+  * Setup Sauce and Travis
+  * Is it possible to override the branch config from the upstream .travis.yml?
+  * Figure out whether "build pull requests" will cause my repo to build.
 - [ ] [#5069](/bokeh/bokeh/issues/5069) 5069_add_docs_only_to_scripts_dev_environment
   * [X] Improve dev_environment script to install conda, conda-build and have a docs mode
   * [ ] Make the readthedocs.org page redirect to bokeh.pydata.org and stop looking broken
