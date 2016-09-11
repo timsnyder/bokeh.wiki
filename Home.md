@@ -8,6 +8,7 @@ I'm going to keep track of some notes here that I don't really want to pollute [
 - [ ] Finish [#925](/bokeh/bokeh/issues/925)
 - [ ] BoxZoom zoom out capability [#3126](bokeh/bokeh/issues/3126)
   * Consider [#4698](/bokeh/bokeh/issues/4698) dbl-click to reset
+- [ ] Clarify undo/redo doc [#3267](/bokeh/bokeh/issues/3267)
 - [ ] Tool Icons [#3250](/bokeh/bokeh/issues/3250)
   * Does Shay or anyone want to draw new icons?
 - [ ] [#4314](/bokeh/bokeh/issues/4314) fixup the integration tests to use models
