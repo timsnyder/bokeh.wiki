@@ -14,3 +14,18 @@ Make sure that you sign up for [Open Sauce](https://www.saucelabs.com/signup/pla
 
 ## Sauce Connect on c9.io
 [Cloud9 allows users to attach to up to 3 ports (8080-8082)](https://docs.c9.io/docs/multiple-ports).  By default SauceConnect will connect to a different port for it's http proxy.  I needed to pass the `-X` (also known as `--scproxy-port`) with one of the allowed ports for Sauce Connect to be able to work from my c9.io workspace.
+
+# Using Cloud9 IDE
+http://c9.io is pretty nice and might be an easy way to bootstrap new contributors into the project, expecially at events like SciPy sprints.  This summer, a couple of the people who hung out at the sprints spent at least an hour installing stuff to get things to build locally.  Cloud9 could (possibly) reduce this to a pushbutton operation.
+
+## Developing Bokeh in a Free Workspace
+Ideally, we could get something to work in a "free" sized workspace.  Currently (14SEP16), the free size has 512MB RAM and 2GB disk
+
+### Installing the full set of deps and sampledata takes more than 2GB
+I'll probably look into a "minimal" setup (documenting the limitations) that would enable a user to get in and at least get something started during a sprint.
+
+### Examples tests won't run in 512MB of RAM
+@birdsarah said in the gitter that she doesn't think people really run those locally.  So, maybe this isn't a showstopper.
+
+### Keeping it Tested
+Ideally, we would "eat our own dogfood" (i.e. at least someone who regularly develops stuff would use  c9.io) so that new cloned workspaces would just work out of the box.
