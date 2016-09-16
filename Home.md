@@ -21,6 +21,8 @@ I'm going to keep track of some notes here that I don't really want to pollute [
   * [ ] Make the readthedocs.org page redirect to bokeh.pydata.org and stop looking broken
   * [ ] Make htmlzip downloadable docs available from bokeh.pydata.org?
 - [ ] Custom 404 page [#4241](/bokeh/bokeh/issues/4241)
+  * github has a good design https://github.com/bigol404
+  * I'm thinking something sparse with the standard layout and a big 404 centered where the '0' is the bokeh icon, appropriately sized.
 - [ ] Reorganize User Guide Pages [#4776](/bokeh/bokeh/issues/4776)
  - Is there a site profiling service that is friendly to FOSS projects that we could leverage to identify pages that should be broken up (load time is only one reason but it is probably the easiest to detect in an automated way).
  - Conda's use of github interactive doc editing is pretty nice.  What are the reasons why bokeh doesn't make use of that?
