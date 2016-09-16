@@ -25,6 +25,8 @@ I'm going to keep track of some notes here that I don't really want to pollute [
   * I'm thinking something sparse with the standard layout and a big 404 centered where the '0' is the bokeh icon, appropriately sized.
 - [ ] Reorganize User Guide Pages [#4776](/bokeh/bokeh/issues/4776)
  - Is there a site profiling service that is friendly to FOSS projects that we could leverage to identify pages that should be broken up (load time is only one reason but it is probably the easiest to detect in an automated way).
+    - http://tools.pingdom.com [example report](https://drive.google.com/file/d/1Tsr8NhDNMQ0ahboRZiubfekeV48YeGacFUJUkrZm5cxm8ErC6N6RtjmyhZcWC4hzgjhUR2LUsgcDYBd9/view?usp=sharing)
+    - GTMetrix [example report](https://drive.google.com/file/d/0ByKMuhzvy6Y9VEhrYlljaXZKNFk/view?usp=sharing)
  - Conda's use of github interactive doc editing is pretty nice.  What are the reasons why bokeh doesn't make use of that?
     - Is conda using reST or MD?  GH has support for reST.
     - Does GH reST rendering use sphinx?
