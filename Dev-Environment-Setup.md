@@ -24,8 +24,18 @@ Ideally, we could get something to work in a "free" sized workspace.  Currently 
 ### Installing the full set of deps and sampledata takes more than 2GB
 I'll probably look into a "minimal" setup (documenting the limitations) that would enable a user to get in and at least get something started during a sprint.
 
+I put this section in before I even had the sampledata...
+
 ### Examples tests won't run in 512MB of RAM
 @birdsarah said in the gitter that she doesn't think people really run those locally.  So, maybe this isn't a showstopper.
+
+### Building the docs
+```
+Sphinx error:
+Unable to generate Bokeh plot at /home/ubuntu/workspace/sphinx/source/docs/gallery/ggplot_density.rst:12:Invalid DISPLAY variable
+make: *** [html] Error 1
+```
+Okay.  So something wants to display to X.  Looks like I need to have xvfb running.
 
 ### Keeping it Tested
 Ideally, we would "eat our own dogfood" (i.e. at least someone who regularly develops stuff would use  c9.io) so that new cloned workspaces would just work out of the box.
