@@ -6,9 +6,9 @@
   * Does Shay or anyone want to draw new icons?
 - [ ] [#4314](/bokeh/bokeh/issues/4314) fixup the integration tests to use models
 - [ ] develop workflow for non @bokeh/core users to run the integration tests with Sauce
-  * Setup Sauce -and Travis-
-  * -Is it possible to override the branch config from the upstream .travis.yml?-
-  * -Figure out whether "build pull requests" will cause my repo to build.-
+  * Setup Sauce ~~and Travis~~
+  * ~~Is it possible to override the branch config from the upstream .travis.yml?~~
+  * ~~Figure out whether "build pull requests" will cause my repo to build.~~
   * with a sauce account, I should be able to point to locally run Sauce tests results on SauceLabs and don't need Travis to be involved at all.
 - [ ] [#5069](/bokeh/bokeh/issues/5069) 5069_add_docs_only_to_scripts_dev_environment
   * [X] Improve dev_environment script to install conda, conda-build and have a docs mode
