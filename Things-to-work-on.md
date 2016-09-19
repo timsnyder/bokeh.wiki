@@ -1,7 +1,7 @@
 - [ ] Finish [#925](/bokeh/bokeh/issues/925)
-- [ ] BoxZoom zoom out capability [#3126](bokeh/bokeh/issues/3126)
+- [ ] BoxZoom zoom out capability [#3126](/bokeh/bokeh/issues/3126)
   * Consider [#4698](/bokeh/bokeh/issues/4698) dbl-click to reset
-- [ ] Make pan&zoom tools configurable in the UI [#5135](bokeh/bokeh/issues/5135)
+- [ ] Make pan&zoom tools configurable in the UI [#5135](/bokeh/bokeh/issues/5135)
   * pan and zoom should have selectable dimensions
   * wheel zoom should expose the ability to leave the center alone
 - [ ] Clarify undo/redo doc [#3267](/bokeh/bokeh/issues/3267)
