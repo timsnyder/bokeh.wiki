@@ -29,6 +29,10 @@ I put this section in before I even had the sampledata...
 ### Examples tests won't run in 512MB of RAM
 @birdsarah said in the gitter that she doesn't think people really run those locally.  So, maybe this isn't a showstopper.
 
+### BokehJS unit tests are flaky 512MB of RAM
+When I started running the unit tests, I noticed that various tests would randomly timeout.  Increasing the timeout for all tests to 10000 ms didn't help.  Increasing the memory to 1GB, I couldn't get them to fail.
+
+
 ### Building the docs
 ```
 Sphinx error:
