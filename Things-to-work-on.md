@@ -1,4 +1,4 @@
-- [ ] Finish [#925](/bokeh/bokeh/issues/925)
+- [x] Finish [#925](/bokeh/bokeh/issues/925)
 - [ ] Add tests for Percent property in `bokehjs/tests/core/properties.coffee`
 - [ ] BoxZoom zoom out capability [#3126](/bokeh/bokeh/issues/3126)
   * Consider [#4698](/bokeh/bokeh/issues/4698) dbl-click to reset
