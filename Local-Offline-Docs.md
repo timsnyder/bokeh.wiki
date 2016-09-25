@@ -13,3 +13,7 @@ This seems to have stripped all of the Javascript content out of the docs.  They
 
 ## wget -mk
 Build the docs locally and then run `wget -mk http://localhost:5009/en/latest/index.html` from the directory where you want to make your locally browsable download.
+
+with only `-mk`, wget leaves CSS links to `https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600%7CNoto+Sans:400,700` but looking at the HTTrack source, it made them relative links and downloaded those as well.
+
+Looking at the details of the plots on <http://bokeh.pydata.org/en/0.12.2/docs/user_guide/charts.html>, each one is in it's own `bokeh-chart-{{hash}}.js` file.  The HTTrack mirror downloaded all of those and they are available.
