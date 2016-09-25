@@ -17,7 +17,7 @@ The missing plots had to do with something in the way `htserve` was serving the 
 ./localhost_5009/en/latest/docs/gallery/bokeh-plot-c257831909f90b2ff92f12acb72fb0ab.js:          Bokeh.embed.inject_css("https://cdn.pydata.org/bokeh/dev/bokeh-widgets-0.12.3dev4.min.css");
 ```
 
-This time, I think that `BOKEH_RESOURCES=internal` might help us out.
+This time, I think that `BOKEH_RESOURCES=internal` might help us out.  I read through the [Environment Variables](http://bokeh.pydata.org/en/latest/docs/dev_guide/env_vars.html#devguide-envvars) again and noticed `BOKEH_RESOURCES=server`. That might cut way down on the size of the documentation on disk given all of the plots and it should work.  I rebuilt the docs using that and see it pulling the js from bokeh server instead.  When looking at BOKEH_RESOURCES, I also see `BOKEH_DOCS_CDN` and `BOKEH_DOCS_CSS_SERVER`.  Setting both of those to 'local' will probably help.
 
 ## wget -mk
 Build the docs locally and then run `wget -mk http://localhost:5009/en/latest/index.html` from the directory where you want to make your locally browsable download.
