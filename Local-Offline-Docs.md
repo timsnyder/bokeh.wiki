@@ -11,6 +11,14 @@ HTTrack3.48-22 launched on Sun, 25 Sep 2016 10:27:26 at http://localhost:5009/en
 
 This seems to have stripped all of the Javascript content out of the docs.  They are browsable and the html content is there but all of the live plots are missing...
 
+The missing plots had to do with something in the way `htserve` was serving the local mirror of the docs.  When I switched to using `python -m http.server 8005`, it was able to start loading the javascript for the page.  However, inside of the bokeh charts JS, we start reaching out to CDN again.  
+```
+/localhost_5009/en/latest/docs/gallery/bokeh-plot-c257831909f90b2ff92f12acb72fb0ab.js:          console.log("Bokeh: injecting CSS: https://cdn.pydata.org/bokeh/dev/bokeh-widgets-0.12.3dev4.min.css");
+./localhost_5009/en/latest/docs/gallery/bokeh-plot-c257831909f90b2ff92f12acb72fb0ab.js:          Bokeh.embed.inject_css("https://cdn.pydata.org/bokeh/dev/bokeh-widgets-0.12.3dev4.min.css");
+```
+
+This time, I think that `BOKEH_RESOURCES=internal` might help us out.
+
 ## wget -mk
 Build the docs locally and then run `wget -mk http://localhost:5009/en/latest/index.html` from the directory where you want to make your locally browsable download.
 
