@@ -19,6 +19,35 @@ The missing plots had to do with something in the way `htserve` was serving the 
 
 This time, I think that `BOKEH_RESOURCES=internal` might help us out.  I read through the [Environment Variables](http://bokeh.pydata.org/en/latest/docs/dev_guide/env_vars.html#devguide-envvars) again and noticed `BOKEH_RESOURCES=server`. That might cut way down on the size of the documentation on disk given all of the plots and it should work.  I rebuilt the docs using that and see it pulling the js from bokeh server instead.  When looking at BOKEH_RESOURCES, I also see `BOKEH_DOCS_CDN` and `BOKEH_DOCS_CSS_SERVER`.  Setting both of those to 'local' will probably help.
 
+It does.  The plots are visible when you get past the links that aren't accessible but there are still the
+
+I looked into this a bit more today and found the [BOKEH_DOCS_CDN](http://bokeh.pydata.org/en/0.12.2/docs/dev_guide/env_vars.html#bokeh-docs-cdn) and [BOKEH_DOCS_CSS_SERVER](http://bokeh.pydata.org/en/0.12.2/docs/dev_guide/env_vars.html#bokeh-docs-css-server) environment variables.
+
+I was able to get a much better offline doc experience by building the docs locally with both of those variables set to 'local'.  A full recipe would look something like this:
+```
+# setup your environment to build all of Bokeh
+cd $BOKEH_ROOT                          # i.e. the root of your clone
+python setup.py develop --build_js
+cd sphinx
+export BOKEH_DOCS_CDN=local
+export BOKEH_DOCS_CSS_SERVER=local
+make clean all
+make serve
+```
+
+I still see a few external resources being used.  
+
+For example, the "Source Sans Pro" font from Google:
+```
+  <link href='https://fonts.googleapis.com/css?family=Source+Sans+Pro:400,600%7CNoto+Sans:400,700' rel='stylesheet' type='text/css'>
+```
+The jquery from google's CDN:
+```
+  <script src="//ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+```
+
+I did notice that the BOKEH_DOCS_CSS_SERVER isn't obeyed everywhere because the 'dev_guide' page doesn't end up getting the theme.
+
 ## wget -mk
 Build the docs locally and then run `wget -mk http://localhost:5009/en/latest/index.html` from the directory where you want to make your locally browsable download.
 
