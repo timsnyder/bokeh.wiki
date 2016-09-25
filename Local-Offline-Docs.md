@@ -2,7 +2,7 @@
 
 Things I've looked into:
 
-# HTTrack Website Copier
+## HTTrack Website Copier
 Build the docs locally and then run HTTrack with
 ```
 HTTrack3.48-22 launched on Sun, 25 Sep 2016 10:27:26 at http://localhost:5009/en/latest/index.html +*.png +*.gif +*.jpg +*.jpeg +*.css +*.js -ad.doubleclick.net/* -bokeh.pydata.org/*
@@ -10,3 +10,6 @@ HTTrack3.48-22 launched on Sun, 25 Sep 2016 10:27:26 at http://localhost:5009/en
 ```
 
 This seems to have stripped all of the Javascript content out of the docs.  They are browsable and the html content is there but all of the live plots are missing...
+
+## wget -mk
+Build the docs locally and then run `wget -mk http://localhost:5009/en/latest/index.html` from the directory where you want to make your locally browsable download.
