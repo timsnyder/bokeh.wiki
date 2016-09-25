@@ -14,7 +14,7 @@
   * ~~Is it possible to override the branch config from the upstream .travis.yml?~~
   * ~~Figure out whether "build pull requests" will cause my repo to build.~~
   * with a sauce account, I should be able to point to locally run Sauce tests results on SauceLabs and don't need Travis to be involved at all.
-- [ ] [#5069](/bokeh/bokeh/issues/5069) 5069_add_docs_only_to_scripts_dev_environment
+- [ ] [#5069](/bokeh/bokeh/issues/5069) 5069_add_docs_only_to_scripts_dev_environment. see also [[Local Offline Docs]]
   * [X] Improve dev_environment script to install conda, conda-build and have a docs mode
   * [ ] Make the readthedocs.org page redirect to bokeh.pydata.org and stop looking broken
   * [ ] Make htmlzip downloadable docs available from bokeh.pydata.org?
