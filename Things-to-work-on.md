@@ -36,6 +36,10 @@
   - would having a real nbextension for bokeh help?
   - I assume there is not a way to synchronously execute code in Kernel from the JS or they would have done that.
   - Just read through output_notebook() from the python side to learn how it works and see if you see anything.
+- [ ] Document known limitations of test infrastructure
+  - Running tests with `BOKEH_DEV` set will make them fail
+  - examples and integration tests won't run in parallel? [see also #1326](/bokeh/bokeh/issues/1326)
+     - Really, I've been running examples with `py.test $(SELENIUM_ARGS) --examplereport=$(call LOGNAME_MACRO,$@) -m "examples" -n $(NPROC) $(PYTEST_ARGS)`
 - Issue Labels to look through:
  - [tag: component: docs](https://github.com/bokeh/bokeh/labels/tag%3A%20component%3A%20docs)
  - [tag: starter](https://github.com/bokeh/bokeh/labels/tag%3A%20starter)
