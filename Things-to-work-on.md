@@ -18,6 +18,9 @@
   * [X] Improve dev_environment script to install conda, conda-build and have a docs mode
   * [ ] Make the readthedocs.org page redirect to bokeh.pydata.org and stop looking broken
   * [ ] Make htmlzip downloadable docs available from bokeh.pydata.org?
+- [ ] [#4427](https://github.com/bokeh/bokeh/issues/4427) improve the dev bootstraping
+  * [ ] make the script use meta.yaml
+  * [ ] document it's use in the getting started page
 - [ ] Custom 404 page [#4241](/bokeh/bokeh/issues/4241)
   * github has a good design https://github.com/bigol404
   * I'm thinking something sparse with the standard layout and a big 404 centered where the '0' is the bokeh icon, appropriately sized.
