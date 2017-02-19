@@ -45,6 +45,9 @@
   - Running tests with `BOKEH_DEV` set will make them fail
   - examples and integration tests won't run in parallel? [see also #1326](/bokeh/bokeh/issues/1326)
      - Really, I've been running examples with `py.test $(SELENIUM_ARGS) --examplereport=$(call LOGNAME_MACRO,$@) -m "examples" -n $(NPROC) $(PYTEST_ARGS)`
+- [ ] [#3933](https://github.com/bokeh/bokeh/issues/3933) create a happiness-like example in bokeh/bokeh
+  - create the example
+  - update user_guide/server
 - Issue Labels to look through:
  - [tag: component: docs](https://github.com/bokeh/bokeh/labels/tag%3A%20component%3A%20docs)
  - [tag: starter](https://github.com/bokeh/bokeh/labels/tag%3A%20starter)
