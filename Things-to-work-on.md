@@ -1,4 +1,8 @@
 - [x] Finish [#925](/bokeh/bokeh/issues/925)
+- [ ] Docs cleanup 2019
+  * remove pointers to the gitter as a place to contact or at least add discourse
+  * bokeh/bokeh#9049
+  * Enhance documentation of BoxZoom tool to explain origin=center as enabling zoom-out
 - [ ] Add tests for Percent property in `bokehjs/tests/core/properties.coffee`
 - [ ] BoxZoom zoom out capability [#3126](/bokeh/bokeh/issues/3126)
   * Consider [#4698](/bokeh/bokeh/issues/4698) dbl-click to reset
