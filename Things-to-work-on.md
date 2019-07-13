@@ -12,8 +12,6 @@
   * pan and zoom should have selectable dimensions
   * wheel zoom should expose the ability to leave the center alone
 - [ ] Clarify undo/redo doc [#3267](/bokeh/bokeh/issues/3267)
-- [ ] Tool Icons [#3250](/bokeh/bokeh/issues/3250)
-  * Does Shay or anyone want to draw new icons?
 - [ ] [#4314](/bokeh/bokeh/issues/4314) fixup the integration tests to use models
 - [ ] develop workflow for non @bokeh/core users to run the integration tests with Sauce
   * Setup Sauce ~~and Travis~~
