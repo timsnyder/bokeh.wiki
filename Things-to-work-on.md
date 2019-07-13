@@ -1,8 +1,8 @@
 - [x] Finish [#925](/bokeh/bokeh/issues/925)
 - [ ] Docs cleanup 2019
-  * typos and formatting changes can go to /bokeh/bokeh#8448
+  * typos and formatting changes can go to [#8848](/bokeh/bokeh#8448)
   * remove pointers to the gitter as a place to contact or at least add discourse
-  * bokeh/bokeh#9049
+  * [#9049](bokeh/bokeh#9049)
   * Enhance documentation of BoxZoom tool to explain origin=center as enabling zoom-out
   * [tag: component: docs](https://github.com/bokeh/bokeh/labels/tag%3A%20component%3A%20docs)
 - [ ] Add tests for Percent property in `bokehjs/tests/core/properties.coffee`
