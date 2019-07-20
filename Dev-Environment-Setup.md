@@ -12,6 +12,9 @@ When you create an AWS Cloud9 "Environment", you associate it with an EC2 instan
 
 To create my custom instance, I followed:
 1. [Creating an Instance-Store Backed AMI](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/creating-an-ami-instance-store.html)
+   * installed the ec2-ami-tools on my ubuntu EC2 image using `sudo apt install ec2-ami-tools` *instructions linked from above talked about downloading an rpm for Amazon Linux*
+   * installed awscli using `conda install -c conda-forge awscli`
+1. 
 
 # scripts/dev_environment
 I have some enhancements to the dev_environment script in https://github.com/timsnyder/bokeh/tree/5069_add_docs_only_to_scripts_dev_environment
